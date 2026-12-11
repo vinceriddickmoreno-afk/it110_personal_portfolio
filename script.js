@@ -70,7 +70,7 @@ if (heroVisual) {
 const skills = [
   { badge: "HT", name: "HTML5 & Semantic Web", pct: 95 },
   { badge: "OO", name: "Backend & OOP (CSC 104)", pct: 90 },
-  { badge: "NW", name: "Cisco Networking (IT 104/105)", pct: 92 },
+  { badge: "NW", name: "IPv6 & Networking (IT 104/105)", pct: 92 },
 
   { badge: "CS", name: "CSS3 & Responsive UI", pct: 90 },
   { badge: "DB", name: "DBMS & SQL (ITE 16 / IT 108)", pct: 88 },
@@ -395,18 +395,18 @@ document.getElementById("close-curriculum-modal").addEventListener("click", () =
   curriculumModal.classList.add("hidden");
 });
 
-// 9. Reserved Resume Slot Modal
+// 9. Resume PDF Preview Modal
 const resumeModal = document.getElementById("resume-modal");
 ["hero-resume-btn", "bottom-resume-btn", "social-resume-btn"].forEach((id) => {
-  document.getElementById(id).addEventListener("click", () => {
-    resumeModal.classList.remove("hidden");
-  });
+  const btn = document.getElementById(id);
+  if (btn) {
+    btn.addEventListener("click", () => {
+      resumeModal.classList.remove("hidden");
+    });
+  }
 });
 document.getElementById("close-resume-modal").addEventListener("click", () => {
   resumeModal.classList.add("hidden");
-});
-document.getElementById("print-resume-btn").addEventListener("click", () => {
-  window.print();
 });
 
 // 10. Click-to-Copy Email
@@ -430,3 +430,129 @@ copyEmailBtn.addEventListener("click", async () => {
     if (e.target === modal) modal.classList.add("hidden");
   });
 });
+
+// 11. Certifications Gallery & Messenger-Style Photo Lightbox
+const certifications = [
+  {
+    title: "IPv6 Fundamentals Course",
+    issuer: "APNIC Academy",
+    date: "January 4, 2026",
+    image: "certs/apnic-ipv6.png",
+    caption: "Certificate of Achievement • Issued by APNIC Academy (Shane Hermoso, Manager - Development)",
+  },
+  {
+    title: "Front-end for Beginners",
+    issuer: "Sololearn • Angular Team at Google",
+    date: "November 14, 2026",
+    image: "certs/sololearn-frontend.png",
+    caption: "Course developed with the Angular Team at Google • Certificate ID: CC-14QI8WBD",
+  },
+];
+
+const certsGrid = document.getElementById("certs-grid");
+const lightbox = document.getElementById("cert-lightbox");
+const lbImg = document.getElementById("lb-img");
+const lbTitle = document.getElementById("lb-title");
+const lbMeta = document.getElementById("lb-meta");
+const lbCaption = document.getElementById("lb-caption");
+const lbCounter = document.getElementById("lb-counter");
+const lbZoomBtn = document.getElementById("lb-zoom");
+const lbCloseBtn = document.getElementById("lb-close");
+const lbPrevBtn = document.getElementById("lb-prev");
+const lbNextBtn = document.getElementById("lb-next");
+const lbStage = document.getElementById("lb-stage");
+
+let currentCertIndex = 0;
+
+if (certsGrid) {
+  certifications.forEach((cert, index) => {
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = "cert-card";
+    card.setAttribute("aria-label", `View ${cert.title}`);
+    card.innerHTML = `
+      <div class="cert-thumb-wrap">
+        <img
+          src="${cert.image}"
+          alt="${cert.title}"
+          class="cert-thumb"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div class="cert-fallback">
+          <span>🖼️</span>
+          <span>Place image at <code>${cert.image}</code></span>
+        </div>
+        <div class="cert-hover-overlay">
+          <span class="cert-view-pill">🔍 View Certificate</span>
+        </div>
+      </div>
+      <div class="cert-body">
+        <span class="cert-issuer">${cert.issuer}</span>
+        <h3>${cert.title}</h3>
+        <p>Issued ${cert.date} • Click to enlarge</p>
+      </div>
+    `;
+    card.addEventListener("click", () => openCertLightbox(index));
+    certsGrid.appendChild(card);
+  });
+}
+
+function updateLightboxView() {
+  const cert = certifications[currentCertIndex];
+  lbImg.classList.remove("zoomed");
+  lbImg.src = cert.image;
+  lbImg.alt = cert.title;
+  lbTitle.textContent = cert.title;
+  lbMeta.textContent = `${cert.issuer} • ${cert.date}`;
+  lbCaption.textContent = cert.caption;
+  lbCounter.textContent = `${currentCertIndex + 1} / ${certifications.length}`;
+
+  const multiple = certifications.length > 1;
+  lbPrevBtn.style.display = multiple ? "grid" : "none";
+  lbNextBtn.style.display = multiple ? "grid" : "none";
+}
+
+function openCertLightbox(index) {
+  currentCertIndex = index;
+  updateLightboxView();
+  lightbox.classList.remove("hidden");
+  document.body.style.overflow = "hidden";
+}
+
+function closeCertLightbox() {
+  lightbox.classList.add("hidden");
+  lbImg.classList.remove("zoomed");
+  document.body.style.overflow = "";
+}
+
+function showPrevCert() {
+  currentCertIndex = (currentCertIndex - 1 + certifications.length) % certifications.length;
+  updateLightboxView();
+}
+
+function showNextCert() {
+  currentCertIndex = (currentCertIndex + 1) % certifications.length;
+  updateLightboxView();
+}
+
+if (lightbox) {
+  lbCloseBtn.addEventListener("click", closeCertLightbox);
+  lbPrevBtn.addEventListener("click", showPrevCert);
+  lbNextBtn.addEventListener("click", showNextCert);
+
+  lbZoomBtn.addEventListener("click", () => lbImg.classList.toggle("zoomed"));
+  lbImg.addEventListener("click", () => lbImg.classList.toggle("zoomed"));
+
+  // Click dark background area outside image to close (like Messenger)
+  lbStage.addEventListener("click", (e) => {
+    if (e.target === lbStage) closeCertLightbox();
+  });
+
+  // Keyboard support (Esc, Left, Right)
+  document.addEventListener("keydown", (e) => {
+    if (lightbox.classList.contains("hidden")) return;
+    if (e.key === "Escape") closeCertLightbox();
+    if (e.key === "ArrowLeft") showPrevCert();
+    if (e.key === "ArrowRight") showNextCert();
+  });
+}
