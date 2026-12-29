@@ -4,29 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Primary SEO Meta Tags -->
-  <title>Vince Riddick F. Moreno — BSIT Developer, Networking &amp; DeepSeek AI Portfolio</title>
-  <meta name="title" content="Vince Riddick F. Moreno — BSIT Developer, Networking &amp; DeepSeek AI Portfolio" />
-  <meta name="description" content="Personal portfolio of Vince Riddick F. Moreno, 3rd Year BSIT student at Caraga State University specializing in Networking, Backend &amp; Full-Stack Development, and DeepSeek AI object identification." />
-  <meta name="keywords" content="Vince Riddick F. Moreno, Vince Moreno, Caraga State University, BSIT Portfolio, Backend Developer, APNIC IPv6 Fundamentals, Sololearn, DeepSeek AI, CSC 126, Lost and Found Capstone" />
+  <title>Vince Riddick F. Moreno — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Vince Riddick F. Moreno, 3rd-year BSIT student at Caraga State University focused on networking, backend systems, and web development." />
   <meta name="author" content="Vince Riddick F. Moreno" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://vinceriddickmoreno.vercel.app/" />
 
-  <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vinceriddickmoreno.vercel.app/" />
-  <meta property="og:title" content="Vince Riddick F. Moreno — BSIT Developer Portfolio" />
-  <meta property="og:description" content="Explore projects, verified APNIC and Sololearn certifications, Caraga State University IT curriculum milestones, and DeepSeek AI Lost &amp; Found R&amp;D." />
+  <meta property="og:title" content="Vince Riddick F. Moreno — Portfolio" />
+  <meta property="og:description" content="Web systems, networking, database, and DeepSeek AI capstone projects by Vince Riddick F. Moreno." />
 
-  <!-- Structured Data for Google Search (JSON-LD) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Vince Riddick F. Moreno",
       "url": "https://vinceriddickmoreno.vercel.app/",
-      "jobTitle": "3rd Year BSIT Student & Full-Stack / Backend Developer",
+      "jobTitle": "3rd Year BSIT Student",
       "affiliation": {
         "@type": "CollegeOrUniversity",
         "name": "Caraga State University"
@@ -43,265 +38,196 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Sticky Top Navigation Bar -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#home" class="brand">
         <span class="brand-icon">&lt;/&gt;</span>
-        <span class="brand-text">Vince<span class="accent-text">Dev</span></span>
+        <span>Vince<span class="accent-text">Dev</span></span>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#home" class="nav-link active" data-section="home">Home</a>
-        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#journey" class="nav-link" data-section="journey">Journey</a>
         <a href="#skills" class="nav-link" data-section="skills">Skills</a>
-        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
-        <a href="#certifications" class="nav-link" data-section="certifications">Certs</a>
-        <button type="button" class="nav-link-btn" id="nav-curriculum-btn">Curriculum</button>
+        <a href="#works" class="nav-link" data-section="works">Works</a>
+        <a href="#certs" class="nav-link" data-section="certs">Certs</a>
+        <button type="button" class="nav-link-btn" id="nav-curriculum-btn">Courses</button>
         <a href="#contact" class="nav-link" data-section="contact">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Light and Dark Mode" title="Switch Theme">
-          ☀️ Light
-        </button>
-        <a href="#contact" class="btn btn-primary btn-sm">
-          Hire Me <span aria-hidden="true">↗</span>
-        </a>
+        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle Light and Dark Mode">☀️ Light</button>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire Me <span aria-hidden="true">↗</span></a>
         <button
           type="button"
           id="mobile-menu-btn"
           class="mobile-menu-btn"
           aria-label="Open Navigation Menu"
           aria-expanded="false"
-        >
-          ☰
-        </button>
+        >☰</button>
       </div>
     </div>
 
-    <!-- Responsive Mobile Drawer -->
     <div id="mobile-nav" class="mobile-nav hidden">
       <a href="#home" class="mobile-nav-link">Home</a>
-      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#journey" class="mobile-nav-link">Journey</a>
       <a href="#skills" class="mobile-nav-link">Skills</a>
-      <a href="#projects" class="mobile-nav-link">Projects</a>
-      <a href="#certifications" class="mobile-nav-link">Certifications</a>
-      <button type="button" class="mobile-nav-link mobile-nav-btn" id="mobile-curriculum-btn">Curriculum</button>
+      <a href="#works" class="mobile-nav-link">Works</a>
+      <a href="#certs" class="mobile-nav-link">Certs</a>
+      <button type="button" class="mobile-nav-link" id="mobile-curriculum-btn">Courses</button>
       <a href="#contact" class="mobile-nav-link">Contact</a>
     </div>
   </header>
 
   <main>
-    <!-- PAGE 1: Hero Section -->
+    <!-- Hero -->
     <section id="home" class="page-section hero-section in-view">
       <div class="container hero-grid">
-        <!-- Left Content -->
         <div class="hero-content">
-          <span class="eyebrow-pill">3RD YEAR BSIT • CARAGA STATE UNIVERSITY</span>
           <h1 class="hero-title">
             Hi, I’m <span class="accent-text">Vince</span><br />
             I build systems for web &amp; AI.
           </h1>
           <p class="hero-subtitle">
-            I’m a 3rd-year Information Technology student focused on <strong>Networking, Backend Architecture, and Full-Stack Development</strong>—currently deconstructing <strong>DeepSeek AI</strong> for visual object identification in my <code>CSC126-Lost-and-Found</code> capstone R&amp;D.
+            3rd-year BSIT student at Caraga State University focused on networking, backend systems, and web development—currently building a DeepSeek AI campus Lost &amp; Found capstone.
           </p>
-
           <div class="hero-cta-row">
-            <a href="#projects" class="btn btn-primary">
-              View My Work <span aria-hidden="true">↗</span>
-            </a>
-            <button type="button" id="hero-resume-btn" class="btn btn-outline">
-              View Resume <span aria-hidden="true">📄</span>
-            </button>
-          </div>
-
-          <div class="hero-tech-strip">
-            <span class="strip-label">CORE TECHNOLOGIES &amp; DOMAINS</span>
-            <div class="tech-badge-row">
-              <span class="tech-icon-box html" title="HTML5">HTML</span>
-              <span class="tech-icon-box css" title="CSS3">CSS</span>
-              <span class="tech-icon-box js" title="JavaScript">JS</span>
-              <span class="tech-icon-box net" title="IPv6 &amp; Networking (APNIC)">NET</span>
-              <span class="tech-icon-box db" title="DBMS &amp; SQL">SQL</span>
-              <span class="tech-icon-box ai" title="DeepSeek AI &amp; CSC 126">AI</span>
-              <span class="tech-icon-box git" title="Git &amp; GitHub">GIT</span>
-            </div>
+            <a href="#works" class="btn btn-primary">View My Work <span aria-hidden="true">↗</span></a>
+            <button type="button" id="hero-resume-btn" class="btn btn-outline">View Resume <span aria-hidden="true">📄</span></button>
           </div>
         </div>
 
-        <!-- Right Cutout Portrait & Non-Overlapping Code Card -->
         <div class="hero-visual">
           <div class="portrait-stage">
             <div class="dot-grid" aria-hidden="true"></div>
             <div class="portrait-glow" aria-hidden="true"></div>
             <div class="portrait-orb" aria-hidden="true"></div>
-
             <img
               src="profile.png"
               alt="Vince Riddick F. Moreno"
               class="portrait-cutout"
               onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='profile.jpg';}else{this.style.display='none';}"
             />
-
-            <!-- Decorative Curved Arrow -->
-            <svg class="hero-arrow" viewBox="0 0 90 90" fill="none" aria-hidden="true">
-              <path d="M72 78 C 28 74, 16 44, 42 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-              <path d="M33 17 L 43 15 L 42 25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
           </div>
 
-          <!-- Floating Code Window -->
-          <div class="floating-code-card" aria-label="Developer profile snippet">
+          <div class="floating-code-card" aria-label="Developer snippet">
             <div class="code-header">
               <span>&lt;/&gt; Code</span>
-              <span class="live-dot"></span>
+              <span class="live-dot" aria-hidden="true"></span>
             </div>
-            <pre class="code-body"><code><span class="kw">const</span> <span class="var">developer</span> = {
+            <pre class="code-body"><code><span class="kw">const</span> <span class="var">dev</span> = {
   <span class="prop">name</span>: <span class="str">"Vince Moreno"</span>,
-  <span class="prop">school</span>: <span class="str">"Caraga State Univ."</span>,
-  <span class="prop">focus</span>: [<span class="str">"Backend"</span>, <span class="str">"Net"</span>, <span class="str">"AI"</span>],
-  <span class="prop">capstone</span>: <span class="str">"DeepSeek+CSC126"</span>
+  <span class="prop">school</span>: <span class="str">"CSU Main"</span>,
+  <span class="prop">track</span>: [<span class="str">"Web"</span>, <span class="str">"Net"</span>, <span class="str">"AI"</span>]
 };</code></pre>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PAGE 2: About Me & 2x2 Stats Grid -->
-    <section id="about" class="page-section section-alt">
-      <div class="container about-grid">
-        <div class="about-text">
-          <span class="eyebrow-pill">ABOUT ME</span>
-          <h2 class="section-title">
-            Passionate about backend systems, networks &amp; applied AI
-          </h2>
+    <!-- Academic Journey (Non-Redundant Background & Education) -->
+    <section id="journey" class="page-section section-alt">
+      <div class="container journey-grid">
+        <div>
+          <h2 class="section-title">Academic Journey</h2>
           <p class="muted-paragraph">
-            I started my university journey at <strong>Caraga State University</strong> in 2023 under BS in Agroforestry (BSAF) before shifting to <strong>BS in Information Technology (BSIT)</strong>. Now in my 3rd year, I have completed all core foundation courses from first year to the current semester.
+            Based in Butuan City, Philippines. I speak English, Filipino/Tagalog, and Cebuano/Bisaya, and shifted into IT after starting college in Agroforestry to focus on hands-on software and network systems.
           </p>
-          <p class="muted-paragraph" style="margin-top: 12px;">
-            Alongside earning my <strong>APNIC Academy IPv6 Fundamentals</strong> and <strong>Sololearn Front-End</strong> credentials, I am actively making and deconstructing a <strong>DeepSeek AI</strong> pipeline to power automated object identification (applying <strong>CSC 126: Graphics and Visual Computing</strong>) inside my <code>CSC126-Lost-and-Found</code> repository for my future capstone.
-          </p>
-          <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
-            <button type="button" id="about-curriculum-btn" class="btn btn-outline">
-              View BSIT Curriculum Progress 👤
-            </button>
+          <div style="margin-top: 22px;">
+            <button type="button" id="about-curriculum-btn" class="btn btn-outline">View BSIT Courses</button>
           </div>
         </div>
 
-        <!-- 2x2 Crosshair Stats Grid -->
-        <div class="stats-crosshair">
-          <div class="stat-cell">
-            <div class="stat-icon">🎓</div>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
             <div>
-              <div class="stat-value">3rd Year</div>
-              <div class="stat-label">BSIT Standing (CSU)</div>
+              <span class="timeline-year">2024 – Present</span>
+              <h3>BS Information Technology</h3>
+              <p>Caraga State University – Main Campus (3rd Year Standing)</p>
             </div>
-          </div>
-
-          <div class="stat-cell">
-            <div class="stat-icon">&lt;/&gt;</div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
             <div>
-              <div class="stat-value">6+</div>
-              <div class="stat-label">GitHub Repositories</div>
+              <span class="timeline-year">2023 – 2024</span>
+              <h3>BS Agroforestry</h3>
+              <p>Caraga State University – Main Campus (Shifted to BSIT)</p>
             </div>
-          </div>
-
-          <div class="stat-cell">
-            <div class="stat-icon">🛡️</div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
             <div>
-              <div class="stat-value">APNIC</div>
-              <div class="stat-label">IPv6 Certified</div>
+              <span class="timeline-year">2021 – 2023</span>
+              <h3>Senior High — ABM Strand</h3>
+              <p>Saint Joseph Institute of Technology</p>
             </div>
-          </div>
-
-          <div class="stat-cell">
-            <div class="stat-icon">🤖</div>
-            <div>
-              <div class="stat-value">DeepSeek</div>
-              <div class="stat-label">AI Capstone R&amp;D</div>
-            </div>
-          </div>
-        </div>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <!-- PAGE 3: Skills Section -->
+    <!-- Skills (No Percentages, 1-Sentence Descriptions) -->
     <section id="skills" class="page-section">
       <div class="container">
         <div class="section-center-header">
-          <span class="eyebrow-pill">MY SKILLS</span>
-          <h2 class="section-title">Technologies &amp; Core Tools I Master</h2>
+          <h2 class="section-title">Skills</h2>
+          <p class="muted-paragraph">Practical tools and concepts I use in coursework and projects.</p>
         </div>
-
-        <div class="skills-grid" id="skills-grid">
-          <!-- Populated by script.js -->
-        </div>
+        <div class="skills-grid" id="skills-grid"></div>
       </div>
     </section>
 
-    <!-- PAGE 4: Featured Projects Section -->
-    <section id="projects" class="page-section section-alt">
+    <!-- Recent Works (PPT-Style Bundled Screenshot Decks) -->
+    <section id="works" class="page-section section-alt">
       <div class="container">
         <div class="section-center-header">
-          <span class="eyebrow-pill">FEATURED PROJECTS</span>
-          <h2 class="section-title">Some of My Recent Work</h2>
+          <h2 class="section-title">Recent Works</h2>
+          <p class="muted-paragraph">Open any deck to flip through screenshots, modules, and descriptions.</p>
         </div>
 
-        <div class="projects-grid" id="projects-grid">
-          <!-- Populated by script.js -->
-        </div>
+        <div class="projects-grid" id="projects-grid"></div>
 
-        <!-- Carousel Dots & Controls -->
         <div class="projects-controls">
-          <button type="button" id="prev-projects" class="page-arrow" aria-label="Previous projects">←</button>
+          <button type="button" id="prev-projects" class="page-arrow" aria-label="Previous works">←</button>
           <div class="carousel-dots" id="carousel-dots"></div>
-          <button type="button" id="next-projects" class="page-arrow" aria-label="Next projects">→</button>
+          <button type="button" id="next-projects" class="page-arrow" aria-label="Next works">→</button>
         </div>
       </div>
     </section>
 
-    <!-- PAGE 5: Certifications Gallery (Messenger-Style Photo Viewer) -->
-    <section id="certifications" class="page-section">
+    <!-- Certifications (5 Cards + Messenger-Style Viewer) -->
+    <section id="certs" class="page-section">
       <div class="container">
         <div class="section-center-header">
-          <span class="eyebrow-pill">VERIFIED CREDENTIALS</span>
-          <h2 class="section-title">Certifications &amp; Achievements</h2>
-          <p class="muted-paragraph">Click any certificate to inspect it in full view.</p>
+          <h2 class="section-title">Certifications</h2>
+          <p class="muted-paragraph">Click any certificate to inspect it full screen.</p>
         </div>
-
-        <div class="certs-grid" id="certs-grid">
-          <!-- Populated by script.js -->
-        </div>
+        <div class="certs-grid" id="certs-grid"></div>
       </div>
     </section>
 
-    <!-- PAGE 6: Contact, Capstone Spotlight & Footer -->
+    <!-- Contact -->
     <section id="contact" class="page-section section-alt contact-page">
       <div class="container contact-page-inner">
         <div class="bottom-grid">
-          <!-- Left: Let's Work Together -->
-          <div class="bottom-col">
-            <span class="eyebrow-pill">LET’S WORK TOGETHER</span>
-            <h2 class="bottom-title">Have a project or R&amp;D idea?</h2>
+          <div>
+            <h2 class="bottom-title">Get in Touch</h2>
             <p class="muted-paragraph">
-              Open to backend, networking, full-stack, and AI data annotation collaborations, internships, and capstone research discussions.
+              Open to internships, web and backend builds, networking tasks, and capstone research collaboration.
             </p>
-            <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+            <div class="hero-cta-row" style="margin-top: 18px;">
               <button type="button" id="copy-email-btn" class="btn btn-primary" data-email="vinceriddickmoreno@gmail.com">
-                <span id="copy-btn-label">Copy Email</span> ↗
+                <span id="copy-btn-label">Copy Email</span> <span aria-hidden="true">↗</span>
               </button>
-              <button type="button" id="bottom-resume-btn" class="btn btn-outline">
-                View Resume
-              </button>
+              <button type="button" id="bottom-resume-btn" class="btn btn-outline">View Resume</button>
             </div>
           </div>
 
-          <!-- Middle: Capstone & Academic Highlight Card -->
           <div class="quote-card">
-            <div class="quote-mark">“</div>
+            <div class="quote-mark" aria-hidden="true">“</div>
             <p class="quote-text">
-              Currently deconstructing DeepSeek AI to understand visual feature extraction and inference—integrating CSC 126 Graphics &amp; Visual Computing into my <code>CSC126-Lost-and-Found</code> repository so campus items can be identified automatically.
+              Currently combining CSC 126 Visual Computing concepts with DeepSeek AI to identify and match lost campus items automatically inside my capstone prototype.
             </p>
             <div class="quote-author">
               <img
@@ -317,131 +243,118 @@
             </div>
           </div>
 
-          <!-- Right: Connect & Credentials -->
-          <div class="bottom-col">
-            <span class="eyebrow-pill">CONNECT &amp; CREDENTIALS</span>
+          <div>
+            <h3 class="links-heading">Links</h3>
             <div class="social-circle-row">
-              <a href="https://github.com/vinceriddickmoreno-afk" target="_blank" rel="noopener noreferrer" class="social-circle" title="GitHub Profile" aria-label="GitHub">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              <a href="https://github.com/vinceriddickmoreno-afk" target="_blank" rel="noopener noreferrer" class="social-circle" title="GitHub" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
               </a>
-              <button type="button" id="social-curriculum-btn" class="social-circle" title="BSIT Curriculum" aria-label="Curriculum">
-                🎓
-              </button>
-              <button type="button" id="social-resume-btn" class="social-circle" title="View Resume PDF" aria-label="Resume PDF">
-                📄
-              </button>
-              <a href="mailto:vinceriddickmoreno@gmail.com" class="social-circle" title="Send Email" aria-label="Email">
-                ✉️
-              </a>
+              <button type="button" id="social-curriculum-btn" class="social-circle" title="Courses" aria-label="Courses">🎓</button>
+              <button type="button" id="social-resume-btn" class="social-circle" title="Resume PDF" aria-label="Resume PDF">📄</button>
+              <a href="mailto:vinceriddickmoreno@gmail.com" class="social-circle" title="Email" aria-label="Email">✉️</a>
             </div>
-
             <div class="contact-details-list">
-              <a href="mailto:vinceriddickmoreno@gmail.com" class="contact-line">
-                <span class="accent-text">✉</span> vinceriddickmoreno@gmail.com
-              </a>
-              <div class="contact-line">
-                <span class="accent-text">🎓</span> APNIC &amp; Sololearn Certified • CSU BSIT
-              </div>
-              <div class="contact-line">
-                <span class="accent-text">📄</span> CV: Available (PDF)
-              </div>
+              <a href="mailto:vinceriddickmoreno@gmail.com" class="contact-line">✉ Email Me</a>
+              <a href="https://github.com/vinceriddickmoreno-afk" target="_blank" rel="noopener noreferrer" class="contact-line">↗ GitHub Profile</a>
+              <a href="https://vinceriddickmoreno.vercel.app/" class="contact-line">◎ Live Site</a>
             </div>
           </div>
         </div>
 
         <footer class="footer">
           <div class="footer-inner">
-            <p>© <span id="year"></span> Vince Riddick F. Moreno. All rights reserved.</p>
-            <p>Caraga State University • Deployed on Vercel</p>
+            <p>© <span id="year"></span> Vince Riddick F. Moreno</p>
+            <p>Caraga State University • Hosted on Vercel</p>
           </div>
         </footer>
       </div>
     </section>
   </main>
 
-  <!-- Project Detail Modal -->
-  <div id="project-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Project Details">
-    <div class="modal-content">
-      <button class="modal-close" id="close-project-modal" aria-label="Close">&times;</button>
-      <span class="eyebrow-pill" id="modal-proj-type"></span>
-      <h2 id="modal-proj-title" style="margin-top: 10px; font-size: 1.35rem;"></h2>
-      <p id="modal-proj-desc" class="muted-paragraph" style="margin: 12px 0 18px;"></p>
-      <div id="modal-proj-tags" class="modal-tags"></div>
-      <div style="margin-top: 22px; display: flex; gap: 10px;">
-        <a id="modal-proj-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-          Open GitHub Repository ↗
-        </a>
+  <!-- PPT-Style Project Deck Modal -->
+  <div id="deck-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Project Presentation Deck">
+    <div class="modal-content deck-modal">
+      <div class="deck-header">
+        <div>
+          <h2 id="deck-project-title">Project Title</h2>
+          <span id="deck-slide-counter" class="deck-counter">Slide 1 / 3</span>
+        </div>
+        <button type="button" class="modal-close-inline" id="close-deck-modal" aria-label="Close">&times;</button>
       </div>
+
+      <div class="deck-stage">
+        <button type="button" id="deck-prev" class="deck-arrow deck-prev" aria-label="Previous slide">‹</button>
+
+        <div class="deck-slide">
+          <div class="deck-media">
+            <img id="deck-img" src="" alt="" />
+            <div id="deck-fallback" class="deck-fallback">
+              <strong id="deck-fallback-label">Screenshot Pending</strong>
+              <span id="deck-fallback-path">projects/file.png</span>
+            </div>
+          </div>
+
+          <div class="deck-info">
+            <span class="deck-module-label" id="deck-module">Module</span>
+            <h3 id="deck-slide-title">Screen Title</h3>
+            <p id="deck-slide-desc"></p>
+          </div>
+        </div>
+
+        <button type="button" id="deck-next" class="deck-arrow deck-next" aria-label="Next slide">›</button>
+      </div>
+
+      <div class="deck-thumbs" id="deck-thumbs" aria-label="Slide thumbnails"></div>
     </div>
   </div>
 
   <!-- BSIT Curriculum Modal -->
-  <div id="curriculum-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="BSIT Curriculum Progress">
+  <div id="curriculum-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="BSIT Courses">
     <div class="modal-content modal-lg">
       <div class="modal-header-row">
-        <div>
-          <span class="eyebrow-pill">CARAGA STATE UNIVERSITY</span>
-          <h2 style="margin-top: 6px; font-size: 1.25rem;">BSIT Curriculum Progress (1st – 3rd Year)</h2>
-        </div>
-        <button class="modal-close-inline" id="close-curriculum-modal" aria-label="Close">&times;</button>
+        <h2 style="font-size: 1.25rem;">BSIT Curriculum (1st – 3rd Year)</h2>
+        <button type="button" class="modal-close-inline" id="close-curriculum-modal" aria-label="Close">&times;</button>
       </div>
-      <p class="muted-paragraph" style="margin-bottom: 16px;">
-        Started in 2023 (BSAF) and shifted to BSIT. All foundational &amp; intermediate courses completed; currently finishing 3rd-year subjects.
-      </p>
       <div class="curriculum-columns">
         <div>
-          <h3 class="col-heading passed">● Passed Core &amp; Foundation Courses</h3>
+          <h3 class="col-heading passed">● Passed Courses</h3>
           <ul class="course-list" id="passed-courses"></ul>
         </div>
         <div>
-          <h3 class="col-heading enrolled">● Currently Enrolled (3rd Year)</h3>
+          <h3 class="col-heading enrolled">● Enrolled (3rd Year)</h3>
           <ul class="course-list" id="enrolled-courses"></ul>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Resume / CV Preview & Download Modal -->
+  <!-- Resume PDF Preview Modal -->
   <div id="resume-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Resume Preview">
     <div class="modal-content modal-lg">
       <div class="modal-header-row">
-        <div>
-          <span class="eyebrow-pill">CURRICULUM VITAE</span>
-          <h2 style="margin-top: 6px; font-size: 1.25rem;">Vince Riddick F. Moreno — Resume</h2>
-        </div>
+        <h2 style="font-size: 1.25rem;">Resume — Vince Riddick F. Moreno</h2>
         <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-          <a
-            href="resume.pdf"
-            download="Moreno_VinceRiddick_F_Resume.pdf"
-            class="btn btn-primary btn-sm"
-          >
-            Download PDF <span aria-hidden="true">↓</span>
-          </a>
-          <button class="modal-close-inline" id="close-resume-modal" aria-label="Close">&times;</button>
+          <a href="resume.pdf" download="Moreno_VinceRiddick_F_Resume.pdf" class="btn btn-primary btn-sm">Download PDF ↓</a>
+          <button type="button" class="modal-close-inline" id="close-resume-modal" aria-label="Close">&times;</button>
         </div>
       </div>
-
       <div class="resume-pdf-wrap">
-        <iframe
-          src="resume.pdf#view=FitH"
-          title="Vince Riddick F. Moreno Resume"
-          class="resume-iframe"
-        ></iframe>
+        <iframe src="resume.pdf#view=FitH" title="Resume PDF" class="resume-iframe"></iframe>
       </div>
     </div>
   </div>
 
   <!-- Messenger-Style Certificate Photo Viewer -->
-  <div id="cert-lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Certificate Photo Viewer">
+  <div id="cert-lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Certificate Viewer">
     <div class="lightbox-topbar">
       <div class="lightbox-info">
-        <strong id="lb-title">Certificate Title</strong>
+        <strong id="lb-title">Certificate</strong>
         <span id="lb-meta">Issuer • Date</span>
       </div>
       <div class="lightbox-tools">
-        <span id="lb-counter" class="lb-counter">1 / 2</span>
+        <span id="lb-counter" class="lb-counter">1 / 5</span>
         <button type="button" id="lb-zoom" class="lb-icon-btn" title="Zoom In / Out" aria-label="Toggle Zoom">🔍</button>
-        <button type="button" id="lb-close" class="lb-icon-btn" title="Close (Esc)" aria-label="Close Viewer">&times;</button>
+        <button type="button" id="lb-close" class="lb-icon-btn" title="Close (Esc)" aria-label="Close">&times;</button>
       </div>
     </div>
 
