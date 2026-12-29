@@ -109,7 +109,7 @@ const sectionObserver = new IntersectionObserver(
 );
 document.querySelectorAll(".page-section").forEach((sec) => sectionObserver.observe(sec));
 
-// 7. Recent Works — PPT-Style Bundled Screenshot Decks (No GitHub Link Buttons)
+// 7. Recent Works — PPT-Style Bundled Screenshot Decks (.jpeg)
 const projects = [
   {
     title: "CSC126-Lost-and-Found",
@@ -117,9 +117,9 @@ const projects = [
     summary: "Campus lost-and-found web app exploring DeepSeek AI visual matching for reported items.",
     gradient: "linear-gradient(135deg, #312e81 0%, #6d28d9 100%)",
     slides: [
-      { image: "projects/lost-and-found-1.png", module: "Dashboard • Concept UI Preview", title: "Detection & Match Overview", description: "Concept preview showing reported campus items, object detection highlights, and live photo match comparison." },
-      { image: "projects/lost-and-found-2.png", module: "Visual Detection Module", title: "AI Classification Pipeline", description: "Processes uploaded item images to extract object labels and compare against existing campus reports." },
-      { image: "projects/lost-and-found-3.png", module: "Claims Module", title: "Matched Items Dashboard", description: "Lists candidate item matches side by side so owners can verify and request a claim." },
+      { image: "projects/lost-and-found-1.jpeg", module: "Dashboard • Concept UI Preview", title: "Detection & Match Overview", description: "Concept preview showing reported campus items, object detection highlights, and live photo match comparison." },
+      { image: "projects/lost-and-found-2.jpeg", module: "Visual Detection Module", title: "AI Classification Pipeline", description: "Processes uploaded item images to extract object labels and compare against existing campus reports." },
+      { image: "projects/lost-and-found-3.jpeg", module: "Claims Module", title: "Matched Items Dashboard", description: "Lists candidate item matches side by side so owners can verify and request a claim." },
     ],
   },
   {
@@ -128,9 +128,9 @@ const projects = [
     summary: "Web system for collecting and summarizing customer feedback in agrifishery operations.",
     gradient: "linear-gradient(135deg, #065f46 0%, #0284c7 100%)",
     slides: [
-      { image: "projects/agrifishery-1.png", module: "Analytics • Concept UI Preview", title: "Satisfaction Dashboard", description: "Concept preview of summary KPIs, category rating charts, and recent feedback submission records." },
-      { image: "projects/agrifishery-2.png", module: "Survey Module", title: "Customer Feedback Form", description: "Captures service ratings and comments from clients in a simple, structured form." },
-      { image: "projects/agrifishery-3.png", module: "Records Module", title: "Submission Management Table", description: "Stores and organizes submitted responses for quick filtering and staff review." },
+      { image: "projects/agrifishery-1.jpeg", module: "Analytics • Concept UI Preview", title: "Satisfaction Dashboard", description: "Concept preview of summary KPIs, category rating charts, and recent feedback submission records." },
+      { image: "projects/agrifishery-2.jpeg", module: "Survey Module", title: "Customer Feedback Form", description: "Captures service ratings and comments from clients in a simple, structured form." },
+      { image: "projects/agrifishery-3.jpeg", module: "Records Module", title: "Submission Management Table", description: "Stores and organizes submitted responses for quick filtering and staff review." },
     ],
   },
   {
@@ -139,8 +139,8 @@ const projects = [
     summary: "Banking workflow prototype focused on input validation and transaction integrity.",
     gradient: "linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%)",
     slides: [
-      { image: "projects/securebank-1.png", module: "Transfer • Concept UI Preview", title: "Balance & Transfer Dashboard", description: "Concept preview of account balances, validated transfer inputs, and a verified transaction ledger." },
-      { image: "projects/securebank-2.png", module: "Validation Module", title: "Defensive Input Checks", description: "Checks input values, balance limits, and recipient fields before committing transfers." },
+      { image: "projects/securebank-1.jpeg", module: "Transfer • Concept UI Preview", title: "Balance & Transfer Dashboard", description: "Concept preview of account balances, validated transfer inputs, and a verified transaction ledger." },
+      { image: "projects/securebank-2.jpeg", module: "Validation Module", title: "Defensive Input Checks", description: "Checks input values, balance limits, and recipient fields before committing transfers." },
     ],
   },
   {
@@ -149,8 +149,8 @@ const projects = [
     summary: "Modular starter structure prepared for Systems Integration and Architecture 1.",
     gradient: "linear-gradient(135deg, #3730a3 0%, #0ea5e9 100%)",
     slides: [
-      { image: "projects/it109-1.png", module: "Architecture • Concept UI Preview", title: "Integration Flow & Endpoints", description: "Concept preview mapping Client, API Gateway, Auth Service, Core Service, and Database connections." },
-      { image: "projects/it109-2.png", module: "Integration Module", title: "Endpoint & Module Hand-Off", description: "Demonstrates standardized data exchange between core system components." },
+      { image: "projects/it109-1.jpeg", module: "Architecture • Concept UI Preview", title: "Integration Flow & Endpoints", description: "Concept preview mapping Client, API Gateway, Auth Service, Core Service, and Database connections." },
+      { image: "projects/it109-2.jpeg", module: "Integration Module", title: "Endpoint & Module Hand-Off", description: "Demonstrates standardized data exchange between core system components." },
     ],
   },
   {
@@ -159,8 +159,8 @@ const projects = [
     summary: "Turn-based RPG exercise practicing object-oriented classes and data structures.",
     gradient: "linear-gradient(135deg, #4c1d95 0%, #be185d 100%)",
     slides: [
-      { image: "projects/rpg-1.png", module: "Character Module", title: "Entity & Stat Setup", description: "Defines reusable hero and enemy classes with health, attack, and skill properties." },
-      { image: "projects/rpg-2.png", module: "Battle Module", title: "Turn-Based Combat Loop", description: "Manages player actions, state transitions, and inventory usage per battle round." },
+      { image: "projects/rpg-1.jpeg", module: "Character Module", title: "Entity & Stat Setup", description: "Defines reusable hero and enemy classes with health, attack, and skill properties." },
+      { image: "projects/rpg-2.jpeg", module: "Battle Module", title: "Turn-Based Combat Loop", description: "Manages player actions, state transitions, and inventory usage per battle round." },
     ],
   },
   {
@@ -169,8 +169,8 @@ const projects = [
     summary: "Responsive personal site built with vanilla HTML, CSS, and JavaScript for IT110.",
     gradient: "linear-gradient(135deg, #1e293b 0%, #4f46e5 100%)",
     slides: [
-      { image: "projects/portfolio-1.png", module: "Landing & Journey Module", title: "Desktop & Mobile Views", description: "Adapts cleanly across phones and desktops with saved light/dark theme switching." },
-      { image: "projects/portfolio-2.png", module: "Credentials Module", title: "Certificate Lightbox & Resume", description: "Displays APNIC and Sololearn certificates and the resume PDF without leaving the page." },
+      { image: "projects/portfolio-1.jpeg", module: "Landing & Journey Module", title: "Desktop & Mobile Views", description: "Adapts cleanly across phones and desktops with saved light/dark theme switching." },
+      { image: "projects/portfolio-2.jpeg", module: "Credentials Module", title: "Certificate Lightbox & Resume", description: "Displays APNIC and Sololearn certificates and the resume PDF without leaving the page." },
     ],
   },
 ];
@@ -309,7 +309,13 @@ function renderDeckThumbs() {
     btn.type = "button";
     btn.className = "deck-thumb";
     btn.setAttribute("aria-label", `Go to slide ${idx + 1}: ${slide.title}`);
-    btn.innerHTML = `<img src="${slide.image}" alt="" onerror="this.remove(); this.parentNode.textContent='Slide ${idx + 1}';" />`;
+    const thumbImg = document.createElement("img");
+    thumbImg.src = slide.image;
+    thumbImg.alt = "";
+    thumbImg.addEventListener("error", () => {
+      btn.textContent = `Slide ${idx + 1}`;
+    });
+    btn.appendChild(thumbImg);
     btn.addEventListener("click", () => {
       activeSlideIdx = idx;
       renderDeckSlide();
